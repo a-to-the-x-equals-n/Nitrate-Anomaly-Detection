@@ -50,15 +50,17 @@ Line plot of nitrate vs time, with anomalies marked (red X):
 ![alt text](data/plot.png)
 
 ## Run
-1. Clone the repo and install requirements (`numpy`, `pandas`, `matplotlib`).
-2. Place the CSV in the `data/` folder.
-3. Use the Jupyter notebook or run the `.py` script to:
-   - Load the CSV
-   - Generate predictions with `predict()`
-   - Evaluate metrics with `metrics()`
-   - Visualize with `plot()`
-
-Example:
+1. Clone the repo.  
+2. Install dependencies from `requirements.txt`:  
+```bash
+pip install -r requirements.txt
+```  
+3. Place the CSV in the `data/` folder.  
+4. Use the Jupyter notebook or run the `.py` script to:  
+   - Load the CSV  
+   - Generate predictions with `predict()`  
+   - Evaluate metrics with `metrics()`  
+   - Visualize with `plot()`  
 
 ```py
 p_labels = predict(NO3N, W = ..., q = ...)
